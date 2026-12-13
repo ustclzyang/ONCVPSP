@@ -1,0 +1,8 @@
+# Preserve the scientific byte streams and their published checksums on Windows.
+*.upf -text -whitespace
+*.in -text
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.patch text eol=lf -whitespace
+COPYING -text -whitespace

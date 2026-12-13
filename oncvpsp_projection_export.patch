@@ -1,0 +1,102 @@
+--- a/src/run_plot.f90
++++ b/src/run_plot.f90
+@@ -76,6 +76,14 @@
+ 
+  al = 0.01d0 * dlog(rr(101)/rr(1))
+ 
++! Auxiliary diagnostic export of first optimized pseudo partial waves only.
++ do l1=1,lmax+1
++  ll=l1-1
++  do ii=1,mmax
++   write(6,'(a,i2,1x,f4.1,3es26.17)') '!EA_CHI ',ll,-1.0d0,rr(ii),pswf(ii,1,l1),ep(l1)
++  end do
++ end do
++
+  write(6,'(/a)') 'DATA FOR PLOTTING'
+ 
+  n1 = idint(dlog(drl/rr(1))/al+1.0d0)
+--- a/src/run_plot_r.f90
++++ b/src/run_plot_r.f90
+@@ -76,6 +76,22 @@
+ 
+  al = 0.01d0 * dlog(rr(101)/rr(1))
+ 
++! Auxiliary diagnostic export; ikap=1 is j=l+1/2, ikap=2 is j=l-1/2.
++ do l1=1,lmax+1
++  ll=l1-1
++  mkap=2
++  if(ll==0) mkap=1
++  do ikap=1,mkap
++   do ii=1,mmax
++    if(ikap==1) then
++     write(6,'(a,i2,1x,f4.1,3es26.17)') '!EA_CHI ',ll,ll+0.5d0,rr(ii),pswf(ii,1,l1,ikap),ep(l1,ikap)
++    else
++     write(6,'(a,i2,1x,f4.1,3es26.17)') '!EA_CHI ',ll,ll-0.5d0,rr(ii),pswf(ii,1,l1,ikap),ep(l1,ikap)
++    end if
++   end do
++  end do
++ end do
++
+  write(6,'(/a)') 'DATA FOR PLOTTING'
+ 
+  n1 = idint(dlog(drl/rr(1))/al+1.0d0)
+--- a/src/upfout.f90
++++ b/src/upfout.f90
+@@ -288,7 +288,7 @@
+ 
+    else if(iexc==-001012) then
+      write(6,'(t8,a)') &
+-&        'runctional="SLA  PW   NOGX NOGC"'
++&        'runctional="SLA聽 PW 聽 NOGX NOGC"'
+ 
+    else if(iexc==-109134) then
+      write(6,'(t8,a)') &
+@@ -371,15 +371,15 @@
+ 
+  write(6,'(8f10.4)') (rl(ii),ii=1,nrl)
+ 
+- write(6,'(t4a)') &
++ write(6,'(t4,a)') &
+ &      '</PP_R>'
+ 
+- write(6,'(t4a,i4,a)') &
++ write(6,'(t4,a,i4,a)') &
+ &      '<PP_RAB type="real"  size="',nrl,'" columns="8">'
+ 
+  write(6,'(8f10.4)') (drl,ii=1,nrl)
+ 
+- write(6,'(t4a)') &
++ write(6,'(t4,a)') &
+ &      '</PP_RAB>'
+ 
+    write(6,'(t2,a)') &
+--- a/src/upfout_r.f90
++++ b/src/upfout_r.f90
+@@ -317,7 +317,7 @@
+ 
+    else if(iexc==-001012) then
+      write(6,'(t8,a)') &
+-&        'runctional="SLA  PW   NOGX NOGC"'
++&        'runctional="SLA聽 PW 聽 NOGX NOGC"'
+ 
+    else if(iexc==-109134) then
+      write(6,'(t8,a)') &
+@@ -414,15 +414,15 @@
+ 
+  write(6,'(8f10.4)') (rl(ii),ii=1,nrl)
+ 
+- write(6,'(t4a)') &
++ write(6,'(t4,a)') &
+ &      '</PP_R>'
+ 
+- write(6,'(t4a,i4,a)') &
++ write(6,'(t4,a,i4,a)') &
+ &      '<PP_RAB type="real"  size="',nrl,'" columns="8">'
+ 
+  write(6,'(8f10.4)') (drl,ii=1,nrl)
+ 
+- write(6,'(t4a)') &
++ write(6,'(t4,a)') &
+ &      '</PP_RAB>'
+ 
+    write(6,'(t2,a)') &

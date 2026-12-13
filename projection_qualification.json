@@ -1,0 +1,1749 @@
+{
+  "schema_version": 1,
+  "native_QE_version": "7.5",
+  "scope": "Software/operator preservation and auxiliary-channel compatibility only; not material or physical validation",
+  "families": {
+    "abinit": {
+      "status": "passed",
+      "manifest_sha256": "80445e150745eb1dd1a00051f9d006c20e756765cdc2edd66603dfc4eb16918e",
+      "tolerance_Ha": 1e-07,
+      "checks": {
+        "Al_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "b7deda4a7b3d922f35d27937fdf2358e9d67883d8effa331d0fed176ab25bad6",
+          "patched_sha256": "e901ae027e87bcc423191beca64ada39605da044aae210bea2464219a85448b7",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Al_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "763aa02cc9ba0ce18a2f762fb9485d769eacc3474609a74c440b45cde2400ad9",
+          "patched_sha256": "e563a9464a6ca6cd4ba3ab00aeeac43531d17dfc969cf828bc4b3e75b24cee4d",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Ar_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "d8ca5efcdcc1465cf7b5c7b541b9b5ff7e4fe66e0a3d0288b57ce233eb62531c",
+          "patched_sha256": "6871aeb9a1dd6a1703081a2a336aaa9cc0a5bcfa1f1030f645c2ab756f3a03f2",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Ar_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "a05ac953d2ef77fe250aa13b332071280e3e76a5174ec2b0fde9b4c77480f6dc",
+          "patched_sha256": "3cf7120da87d7832a293b603fb8596d79fe4bbf250e423a6ccf257a00885fe30",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Au_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "16b42bd4643e0920d5890c1124170a19ca2964e027735855806170bb5a5be0f8",
+          "patched_sha256": "19dba449b5cbf11c09a6d9968e9a828bf4a4a4509d4e2d5d589f4891f11f0651",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ]
+        },
+        "Au_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "c5866a5fc114b5fb0fd10d1a22d82b53720ea3401419cec0789da3b09a43ae5e",
+          "patched_sha256": "67f877f4f1c0c99471077930651e354723bf10e99aabc17cc1c2931556166eb3",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ]
+        },
+        "Ba_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "ac73e161a99670831dd3778016b1b9fded76180c286403aa09e8887bc6ae5777",
+          "patched_sha256": "19925b749450efb5efde93861b439e62d084de8792cfa1d0731b1e647930ac92",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Ba_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "bf98c169c119d987b2bc1f2d1ce7e565f3d94d4f27a1009be769eda05f6f8d27",
+          "patched_sha256": "f83bd965c1e24bf9b82a21ac050e930664661426addca1a920bef1173eb6e2bc",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Be_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "564ba6120a899da8090153fee1e22b13d665dd02c1a9d4f2218cbe3920e5378f",
+          "patched_sha256": "08b99fd4bd9cc7698e53834bd1eed2e105ea458e1838dd3b1e318badea87abf4",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": 0.5
+            },
+            {
+              "l": 1,
+              "j": 1.5
+            }
+          ]
+        },
+        "Be_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "20071d5c0db60258414d4f6d1ab02b28e1e0cd1db49a0bffc3ff901c426b6b6f",
+          "patched_sha256": "b94c15a81f39c6b226d4c604e8aa0295fea0281a107b3b965ccc1ce01bd9dfe6",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": null
+            }
+          ]
+        },
+        "Br_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "f66edbcc16908144f4515b2240e10c34c849b65754c3b57eb8486e68ce144801",
+          "patched_sha256": "a9b6c9c75ede92ba92b5664af978c78ad3caa2e2464736f544fbb7de348e7564",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Br_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "79a03edb85389007a85177c11fae839f925561ad1ec68f69d1251dc22f59a2b7",
+          "patched_sha256": "e72570fded9c2c38e789657adf626aae1746d940e92d8b2b0eb8b9007fe9afdf",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Ca_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "2fb47318f794c2e36a8684fb54dcd949cb929a299c5beceed6aae3a3c89cadd4",
+          "patched_sha256": "3a3818f1bc7487bfea02f33467d6eb7c8755d779cf1dd1817865c1f7a0cc1e6e",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Ca_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "70aa603263a3bc55ab716723e509b23adebef123a87af7ddcd705f2c1711b1cc",
+          "patched_sha256": "39270f2cc7d7e83bde15b2f90e31cf5cdbd8618e946d99034f4cb4554589806f",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Cl_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "3f9da020e8630f4af32c2554795be48a815805247d78b95b3cb934494a9225c6",
+          "patched_sha256": "f97b149017e1bdf9ee91af09f7eb4b19ef50a93c2ea1ca2cdd992dc50254b491",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Cl_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "a606b9729841049b0f3ce1fc4335fc26e75c81ba4ecb991e627482e8b8e0f677",
+          "patched_sha256": "5aba9e75771d9e22f196a368180dfd14ad8bde3e15b08a5cec00056a21b5352c",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Cs_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "4dd43ff81b9c80ff2d6368d8fdbf5fd83b0505055319c0b61909e6054a033af9",
+          "patched_sha256": "3e8598bd9adc681c1ca01ce5ef134443b9d813f9affce8773ec39ebe3fb4d2b2",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ]
+        },
+        "Cs_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "514dbd6e5093dd0beca9d484c94877264173ae3cebab3b61ddddc61d5f95482c",
+          "patched_sha256": "3ca13dace0ef1b111818484859d64e7d7ee1d41e715b9a3fe2c58d044afb70be",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            },
+            {
+              "l": 3,
+              "j": null
+            }
+          ]
+        },
+        "F_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "88933c9e2afe1c75d331242cf785003ab8d758d5b5fb238eec755f09d3e19493",
+          "patched_sha256": "7a7465aa0c24d168f171b9dc083d3d74a3de98458fbaa5994583efdbde6a3da2",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "F_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "512adc7ac5199c79b8c0f3e88e85b1fca930ed17eb5a34244fb58c314cb9636a",
+          "patched_sha256": "0ed2bd9aeb36bbf61ad3dc9fb1572c302de7e2645fcb509ee94fd2ceafd6644c",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "H_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "95b163bb641deeff862fe94425fb97b1d85dd45062f5d7a8f5756d632e83c589",
+          "patched_sha256": "a779345fa71e88e1f633a8a16eaa70f2a71f32fa1c471dc4e16b5f5c221edee8",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": 0.5
+            },
+            {
+              "l": 1,
+              "j": 1.5
+            }
+          ]
+        },
+        "H_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "e5ee4b2f74aa051d63f35b53fccb2d9b78fdd987c65d720bba7919a991eca0aa",
+          "patched_sha256": "e2e30fda824923546356b6d3d364eb12ddc1b2b8ff07106d61de4126e0e74c6d",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": null
+            }
+          ]
+        },
+        "He_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "c804021bdd68e2fcfed5d58db0cf45a752e871bec67080ae2edda75b9950c171",
+          "patched_sha256": "e6fd0f356d9e55948515fae5839e6cd5578c3f430da2eb4ea7b273957b68d6d4",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": 0.5
+            },
+            {
+              "l": 1,
+              "j": 1.5
+            }
+          ]
+        },
+        "He_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "064092728c07b77eccd709e9da8a0488311238fb243ca4ccb0fc5aa7ef08fdb5",
+          "patched_sha256": "4958c142eee02073bd2b983f5eeab8c8eae755e0db9a6d182a9dab1ad5b8faea",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": null
+            }
+          ]
+        },
+        "Hf_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "47ddc58e327064086a5ce7da8eaa97dd0af025963d4eb2cee45bd79a2cabe0c2",
+          "patched_sha256": "ffacc1406e94e538ae4890d31b9df4abc117657cd49f2dc8026ec635d413d28c",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ]
+        },
+        "Hf_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "9a23ef4964db7ee2001a254a77f6349d0e1bd8e9a214bf2a25a5542150682871",
+          "patched_sha256": "0ba4f786acfc86fcd6bb2e5497f26cd7f00dc13cf7d2e23e93b5640a1760f6fb",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ]
+        },
+        "Hg_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "1375880b78d192282a4604bfb730e0e109a4bb875addc6af4fce83e934f55cfd",
+          "patched_sha256": "9b95f180cf8aff5d644c565b8d9d31713520c086884fdb4117425d7e16be0b8b",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ]
+        },
+        "Hg_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "a8dabb12dcc0e55340f997b120612cbfc6df46a392260621cfa857b5013efeb3",
+          "patched_sha256": "69d47718d7837caa49da1a053ade03b7e9b8c45deeb2896a3cc0336767d281cf",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ]
+        },
+        "I_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "7a619957f955ea834ab430894d2dfa956d38c8f91038afd253fc5d62605d0714",
+          "patched_sha256": "5bf0b531bfc5395bf408b7da49d056dc0b8725e834f4235aa24fb194feecd49d",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "I_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "ea7123630fb49fd95fead580c76ab54e46371362f4e8914fe744aa5178783986",
+          "patched_sha256": "dc93e1fd889ae4460e7062c4c09ecb4dc388e1371b4f3f92506bbd85312e1ee6",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Ir_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "d43347ed41d828d58270a33f2833e87d24d34a5e45ae33c859491547e96f49da",
+          "patched_sha256": "3a837928cffc1a56b65a1dbb155dec272e379ce45c6ac18749799abcee0b63ce",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ]
+        },
+        "Ir_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "93302cc5592571d9bb6a0e87dcf7dbf0f9b178e6b06ca7f77dc271dccd2b846a",
+          "patched_sha256": "26f7caf1ecdc5e018d97150a00110c5389b821245f58d3ddb2e17bf24f5f3722",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ]
+        },
+        "K_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "e011a82b3aaaae3a791a09294797d0bcde9419892a6307caa186ac5cfcb95f2c",
+          "patched_sha256": "ee5b87edeca2826d5a0bcf348c7999b174e354ec985b8730a3d07d66a4a0bac2",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "K_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "6a12ec924cf2af52dfbd16a1a96d97deba1c3d292887280aaa40da0bf9915647",
+          "patched_sha256": "4b1eeb884ab2bcb0d16ff7e0b369bda7ac0b9b4b06b7532e156726e592982f96",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Kr_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "63a132a7bcc8b0bd5cced4da03c404ba247b01be6854cd29f23c1306284a7a8b",
+          "patched_sha256": "05785c4382145a136457a5687e62a6bb60eae5031fc1caf07088d530600ee7dc",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Kr_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "49f3c8d7b67bc09fb39dbb9ede90589a66f5eb856b10bfa64b70d863dddfcbb1",
+          "patched_sha256": "f53134d17479cd1d9b8c08b8a813be4dffc1bb42bc338815af42d6bdaf494f1b",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Li_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "9d3b8bdbfec5fc74b3c045010d56a9e908d4fe4c4a5f0505c0ea83dd01624b92",
+          "patched_sha256": "8e399b92650cf179ad0ebc4986de765b204aa394cd54d7455171478ad3d5a8c5",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": 0.5
+            },
+            {
+              "l": 1,
+              "j": 1.5
+            }
+          ]
+        },
+        "Li_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "c618f91dc57000278fdc6db70b87c73b37a96b2c30ccd1074c0e1920a2032faa",
+          "patched_sha256": "81420535cdd0556f5d2e1af8c5868279eeffa7da86dd5136a2ba342c0a1025c5",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": null
+            }
+          ]
+        },
+        "O_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "e779e716dfd1175c680f4dd9b4a5ea7a0b7bed5213bdbc02564acf08dd5a5ea6",
+          "patched_sha256": "794098c4f4f5e17f2016d9921474dcc000e7fcd325edfa1b6c075c4b1c1ecc33",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "O_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "0c82cd3e626181a4fbf7be969896028ace9804d30c87c3991e574f7289c5feb3",
+          "patched_sha256": "4efe8379060aa6bcc5e4139d9b98df5d44d8b137b1943afd54cf4725f9c352f0",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Os_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "29041016f90e5f462c5030c809e3372baff414c79849d8954e0fa75ab005467e",
+          "patched_sha256": "5fb082e3db3af61bdc68095ab561fdfb38030743ad25b8eab9866af57170ff32",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ]
+        },
+        "Os_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "e2e679355bf1de8616d9ac4274cdea165870f19138cd89ad9e3f1c6dd809d1c4",
+          "patched_sha256": "a042f6d217c6dc24e6cd8e298ae20ee739fab59db3e5bc84641843e30cb6e030",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ]
+        },
+        "P_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "cbb5335a52a44cf4f246aeb8b5097cfc8a5de6a292a3671d994fa024769acbe4",
+          "patched_sha256": "7f696d0e8456028b45c7b6501cfef0b8e3214be7e5389c86f42827e173037da1",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "P_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "9076687f1b7041232d4f70c30eb603645b94460af9e28fff82914bb0aa21aa26",
+          "patched_sha256": "2e2091d6e715d2817d5578999b7da1fa93381f085e9d6b0d495c25ddafb3f1b8",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Rb_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "8711baeea38a0c38581383b34f6d8b2968a4caea3519bddb56d3584232707745",
+          "patched_sha256": "643c796eba4933c38e51c18095c36e892c62a6811889c4975b6fd03b99b25fb4",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Rb_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "c7ac805e77d34bec710d956ec7a71485bbb5749296fa4331380dc077279306bf",
+          "patched_sha256": "3e19900bb5433ff692423e1a98ed2d5482fac984cb3d0d368f95af53d42fec4e",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Re_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "cae84b2b3cb7dbd1177502ce313d52bbc8979b98637d7edfe9011763045c11ac",
+          "patched_sha256": "7d36ca50101098703dbecba55a17c5c2954cd9a8d060381f59fad948ae7f11e3",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ]
+        },
+        "Re_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "39682af3f236a3bab38c206f8c70cb9638c78c740d708f67dcae1af14b97f866",
+          "patched_sha256": "1d6b817b7df7bf8c95149a8f343781b4e52b856e5a11b35b8260a55a0dd7923b",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ]
+        },
+        "S_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "64892db35ddf85df79f4d702ed6a0c5c14bd9aea0f5802d27e982fea2b622293",
+          "patched_sha256": "05e032a811f0e7ee5a64383049d1b3d075e3d9e0412ca8a6dc646a311a47c650",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "S_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "352b9c4bda49c74b5575f0843f1623a6c17efdfe08fcc8e1f7fd0b8363b4f83c",
+          "patched_sha256": "8ef0f324cd803a20412d8eb2d910ffc403716701ce576575c55766bf06da21b1",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Si_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "9c0d59dd02567645a218d1211be12948766a7bf46f661ed45423bccf4f0e806f",
+          "patched_sha256": "43f9dc51f534b073162911da049ae2cc9fd848e5eae5cee8f912fffff637ba09",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Si_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "2ca889f564bc9a9d0e9d1e5396fc51d7f074bff72513f252499a27e3a3e2347c",
+          "patched_sha256": "d378f831f6608630b52c4542bfe3e2b2ac6d1921cd5b6b43c2225d17fd6fd9e2",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Sr_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "1315e13c01e10670f1dd2354a6a28167d2675d39b6435a9734062c22db2ae6f2",
+          "patched_sha256": "7c1003a0d348c94f286ae47de4dd55ba2ac6bcc0fbfa84e7e53c7d71a2df5ac9",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Sr_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "531fef8e269a7d4a690478d33267bef7c1d5675a5db87814b76b98ac6babffd9",
+          "patched_sha256": "a1e96922767a792d6a6726d9795acd84b06c9aea43ff7e1fb07f703e86bf9f32",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        },
+        "Ta_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "aa7ddd75fda2936edd491814021866c27fa5fbf6c952a37ea32139c2db74cae3",
+          "patched_sha256": "5e0946ba5babe88e1145bf0396fc471e3826f18c171d46a017de2133e7ba4524",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ]
+        },
+        "Ta_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "1c42c99cf04cc6c73f00a95dfdc9c6e40b38187bd70d3dde4f4e1469a19f35d4",
+          "patched_sha256": "6be12363b4cb4a86924749035930d85127eca6d68e896afffcd7d066a7acc410",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ]
+        },
+        "W_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "fa4158adb3cbbb0a5d7e88089145c0f0571c4887783c6ffb8e4cc25327353227",
+          "patched_sha256": "b454cf801176242343b7fd3fa485f9060e44c00a5cb8bf1445d9e08e496df13a",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ]
+        },
+        "W_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "48ca823193524874ee933684878c4b7706cbf9ae769fea9cc9f8f97931f0b73f",
+          "patched_sha256": "cc5728bf0f337b04cb4925086fcbcbf921ffa95c1515326a08b93a0dc766cb55",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ]
+        },
+        "Xe_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "a2ba7c711f375cb3f1df336718e81a79e6b370432d6f89167dd2938fb3d83c1e",
+          "patched_sha256": "10777e25fcdf7d5ccf0ed3ef974fc978459a764652a24cdedef6bed7e9c96df0",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ]
+        },
+        "Xe_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "65d323d6a7604f39826416460233322320c75ba91623a9810140130c64872939",
+          "patched_sha256": "c3ba0d335c71391e2c1afbf5140a8dd8b655f55d9ab6ca54a8825994bcf09d20",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ]
+        }
+      }
+    },
+    "sg15": {
+      "status": "passed",
+      "manifest_sha256": "6fc5e6e7d11f49f8389f651ce71d9a7579c9495fcd908ea9d770777a51449e6f",
+      "tolerance_Ha": 1e-07,
+      "checks": {
+        "As_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "00fa3ded163b1b1eebb243bfefbafc64ed05df97c061a60c87c66a3a68349e06",
+          "patched_sha256": "ca2bdcb079a0799cb7db73a30a96bb451c5f496574e5c935ba7a90611b652f02",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "As_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "573b523a97f9caf9a8935f13f0bba075777c4d2fd760a8658c9e7458f4133e47",
+          "patched_sha256": "ec46ff206e3387983108390e1c93d46203694b76c45c9a50edbc7d43434d9d16",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Au_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "f401997d1357740ba3dce04cded85c19478157eba1b93ec50b0e952683bf57cf",
+          "patched_sha256": "469bb9e7d615e5aac610dbb5553db9695d14259a6d6537625d08e3775f011d5c",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Ba_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "9339fa8a93f64b3f9ae71ba9c8b18a8b08f85988da63dfcd2ef9b43d635ac450",
+          "patched_sha256": "57b826e64b0833e48b532380a9c79c9a21b4175aa8a89d659091e54b4ef01796",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Ba_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "3de0dbfe14a55b5a480cb8771b204f2c640fb4b6d479dc9918d57b708555707c",
+          "patched_sha256": "89c7021b1d3df3e4b81e7a4b64549a671bcc2600e432d545487ce55c6d10c074",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            },
+            {
+              "l": 3,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Be_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "bfe35ae6ec88c521c38effc5e5ba4e9420bf1572ff6f0e98190021a489510a37",
+          "patched_sha256": "b00bf08472b7656edf182c7b1dadc913d4b19b0a0fd8604a3cdf3d017554c2d1",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": 0.5
+            },
+            {
+              "l": 1,
+              "j": 1.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Be_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "bbfd28f28910872ea40e3e14e2d4da86dca62cd1b56708f8d5acf629b7e52ac0",
+          "patched_sha256": "b363ec79d4acace272fb0a309af3288803346d1d8023ea39e568acdd009a7711",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Bi_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "9df30f09a4e4f8703f37b0e1db1095da5940d515f8aae23d0f4a3444abb84b6b",
+          "patched_sha256": "18b47226f659e35d2fdeec66b3babbe30b0bbd8d9a7955a140d68deaa6e543c3",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Bi_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "f349e654f18f9fe26fc58094c4501088964d5266b5dfb8770e5480a85229b17b",
+          "patched_sha256": "446e7d2089975c3cc9a0effb2102bcdb36423bf3cce3a9e9687bf5dc39463cb3",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Br_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "4342d3c2e051e054765fd5e70b33110407fad0ded9bd9209b022e554fa6643a4",
+          "patched_sha256": "7031bd271b537aefb6eb68cbc876fe07db61925f590d1098bb0c8a09bb297254",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Br_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "efaac90ef35caf25a8f8806783da9541c54360fdbb9a5a7fa217319b4eeb4b75",
+          "patched_sha256": "fe60ba84a0811cb877f3445466e53693a0d9d95bed3f01b34e38f5cc3c8ecde3",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Ca_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "6bc0b935106f3d1baeb5675b36f2a3138436c6302704b8337acaf05b09152bde",
+          "patched_sha256": "1f662ad81bb5227f3ae65c82e321ebff013c848e2e215da35d657f7b36fcfa64",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Ca_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "fc491271a4047e499e88b956528400717be8c75548c07ce546a2749bd6b013f4",
+          "patched_sha256": "461d522d3202ffaadfabaf9fa1d5c1165014ddd1380ee713499447034de2663c",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Cs_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "8314047aca08a9adc27e73e3aaa220950067a43265092c3d54480c48d23bf48b",
+          "patched_sha256": "542d390e27d9f1a2cac04dca81151c5628a36dccd80e4a9475c0605f0d4b525d",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Hg_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "354506a0f59a125985b6f8a1d64ad9d8ea355b2212ebcb892dde80e88e888df4",
+          "patched_sha256": "ffb5c465ed5cebf38700924361452532178fc1ff06a81d03d7317445c11d191c",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Ir_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "ca86804d1795f5e9ac7682bc5c9e23245d23060fe5802db4f658f2cea4d7c0cc",
+          "patched_sha256": "72a0cd92bc5bb2df7e79f43439b7584a16e1f75527da5f871a18c00c96a0996b",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "K_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "280cbffe0de6f7a79f582846d45d5bb8fc6db3f198ea4ee372147b33dc62bf05",
+          "patched_sha256": "d3c32c38f10bd3cbd6467a633bc1836592de07d65c2a1842267f10ba2aa4b10d",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "K_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "68b5dfb82c85c348bf593a01f003384b32ce33ad3a3b80feea3f5d707b282063",
+          "patched_sha256": "db6178ba7bc6a5563af5f1af99ad05d803e3db36123f449b6d13dadbc6e5f02b",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Kr_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "d1327cba18d6c07ada7bfff2c7125485fbc8c7990b982386603e8b18f0d23bfe",
+          "patched_sha256": "68b20d0c825f6888b7a422175c320e3046fab8523417653647fde75bff8d77d3",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Kr_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "cf54ef339cc38cbeb884c262073fc7ceff08d7a0de9847a0c2d97edf70d1d5cf",
+          "patched_sha256": "641b68043cc6968db638b21ea119b4a1cdf25b78f477ab6e778a2f4fe8870228",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "La_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "b4b6ca50f2dd57ef22586319c67f3cc4bce05e71dd4c8f0030d50d3b6466f9f9",
+          "patched_sha256": "30c0df7c8e0739909931d4f0054600144cc2fc583fa72d272fb046b5a6cae26f",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "La_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "4228283298223309d369e079faea251b13867e0965da2d0cfd3069e5193277e7",
+          "patched_sha256": "1eb04b88339758a6bb3c938d938213ef8f57b7b588dce8d48f6a51b071b30f3e",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Li_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "4db3f6ef2067a75a299f4edd9515f3786cd62ee085183104ebdbfdaa37c1441a",
+          "patched_sha256": "200cccbba607902c382cf157adeb04b479405874ef59f59014d17a76e331819e",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": 0.5
+            },
+            {
+              "l": 1,
+              "j": 1.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Li_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "46e368eac3e670bb302c7b09d45e5432b53badc2ab1b2e3b51f4ad7c2c23f626",
+          "patched_sha256": "519991da082e157e521c27c30d75eb4d6d507e19d1f78619dee774094695146b",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 1,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Os_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "251a7d6c9e10b58246527e5abb4c5ad781ab975f7d336553bd90a751275b042a",
+          "patched_sha256": "6dd79cc4c5e8088de929a54a46cba441b851da0fa6bf5bbf48abdeb9eb5a063e",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Pb_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "f92c91cd783fd5a2fe90e671b364ffd8d62dd1e28171119f37fc25cbaf8fe2ca",
+          "patched_sha256": "4c8e9513af54f6d87fbb003042836174efb9907640688aeb60c03b14cb5703c2",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Pb_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "7f676076092bd0375f18b8d26354a06ac4af124c535d3ad73d90ef1ce1f6d477",
+          "patched_sha256": "7df12280b04b69dfb6ec3c11465d2c9f458e78913a121d7c73cd5a30ae85207e",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Pt_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "c50ecc3796eb7b830a00f7f2050629cc1f6ff41b67da22c6a2c401ae471a8a7d",
+          "patched_sha256": "007b16ad5bf48f1acaeb3b585c15d19e7e4f7142eac9bcf76a1478d4ff360948",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Rb_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "4d5478a75095ee109c94e0710246ca9e8b456e7d3603f1cb79e03c89606d95ce",
+          "patched_sha256": "3a5df1cb7d62e4329c97ceb25d47e59e058c709d59c2e06daa4451d78fd1cbdb",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Rb_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "cdf4a3615eccdcfbd98c25e24277a5e78b2cd22d078ba733306583c577355fd9",
+          "patched_sha256": "5ff6b962868d991d6cc12f88faed0baba263c8689b1e9a871ac7867842309f79",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Re_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "edac9e7cb3621908622baa3b194bf1a04eedd42502392d47ab9f025e61e628cc",
+          "patched_sha256": "64b86caf190c5f2e8df9eb77528836d38eb660df570abcc39e242835cedfc262",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Se_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "3fa994cec020f3e3d27c676528ff9e63711f47322e120aa059f6e272042709c9",
+          "patched_sha256": "bb98de8e43cc5e4a78df85cb49630d0670abec5610252c39e8a90acf55ab6fe1",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Se_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "d19d1c9afc6eebabd9def3eb945bf11ef75fbfbb0e862200d72232914b3f2474",
+          "patched_sha256": "c36ce21eebdad65b42678985a1eda7df41ee9feb804a7062f57a5b4e70b67cc2",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Sr_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "3c1d3a520e77e61a3a5ee0812e0dfbf37f2595412608737cd5d67aa53f8b221f",
+          "patched_sha256": "e415e2ad748b50e91e186acad00b322c119761a5f0a4f49a0dc254032f4e81e6",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": 1.5
+            },
+            {
+              "l": 2,
+              "j": 2.5
+            }
+          ],
+          "diagonalization": "cg",
+          "SCF_reused": true,
+          "pdos_window_eV": [
+            -13.359126564763477,
+            6.640873435236523
+          ],
+          "pdos_delta_eV": 0.05,
+          "lowest_saved_eigenvalue_eV": -132824.67699209356,
+          "upstream_spectrum_warning": "Extreme deep eigenvalue in the original UPF fixture; independent ghost-state/physical validation required"
+        },
+        "Sr_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "2bbc0dbdc1966d91175641660d8710515df64a55a35353b6700c05e2f0fd2b26",
+          "patched_sha256": "2f18daa9850a2a96213be2edadb44b7d5ab71d207e66a64cea7fed52aa4131a7",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 2,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Tl_ONCV_PBE_fr.upf": {
+          "status": "passed",
+          "source_sha256": "407d419170e63000fdb9d26149cfd0d1db29126fcefdd46494af840f22b568ce",
+          "patched_sha256": "a20d3544655badf3d5d86f0e4549ef06cf81654a5ac17e17594bbf17f3d4ab72",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": true,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": 2.5
+            },
+            {
+              "l": 3,
+              "j": 3.5
+            }
+          ],
+          "diagonalization": "david"
+        },
+        "Tl_ONCV_PBE_sr.upf": {
+          "status": "passed",
+          "source_sha256": "a35e1a85ee449ce518d163d0ba21bc9271f1897786314958640c1858881e0423",
+          "patched_sha256": "bb039c299ca121ccd9a7bc99294973099181738c86d1561fc19a4bae06028891",
+          "total_energy_difference_Ha": 0.0,
+          "max_eigenvalue_difference_Ha": 0.0,
+          "copied_checkpoint_projection": "passed",
+          "SOC": false,
+          "added_channels": [
+            {
+              "l": 3,
+              "j": null
+            }
+          ],
+          "diagonalization": "david"
+        }
+      }
+    }
+  }
+}

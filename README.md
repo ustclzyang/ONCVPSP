@@ -1,3 +1,29 @@
+# ONCVPSP: auxiliary projection completion
+
+This is a fork of [pipidog/ONCVPSP](https://github.com/pipidog/ONCVPSP),
+based on upstream commit `15e29810cb80ae5b814413f73376b379f26d6a3f`.
+Credit for the original collection and input conversion remains with pipidog;
+the ONCVPSP generator and method are due to D. R. Hamann.
+
+This fork keeps the original `abinit/` and `sg15/` layout, filenames, generation
+inputs and `oncvpsp_gen.py`. It completes missing zero-occupation **analysis
+orbitals** in 60 abinit and 37 SG15 UPFs, including matching spin-orbit labels.
+All original potential operators, densities and occupied orbitals are retained
+byte for byte. The remaining 175 UPFs are unchanged.
+
+See [PROJECTION_CHANGES.md](PROJECTION_CHANGES.md) for the radial convention,
+limitations and validation, and [projection_audit.json](projection_audit.json)
+for every original/derived checksum. Run `python verify_projections.py` to
+verify the installed files and reconstruct their upstream byte streams.
+The original upstream README follows below.
+
+Known upstream issue: the SG15 fully relativistic Sr fixture has an extreme
+deep eigenvalue. Its auxiliary-orbital compatibility check is **not physical
+validation**; see the explicit warning in [PROJECTION_CHANGES.md](PROJECTION_CHANGES.md)
+before considering this file for production.
+
+---
+
 # ONCVPSP
 Optimized Norm-Conserving Vanderbilt Pseudopotential (ONCVPSP) for Quantum Espresso in UPF 
 format. 
